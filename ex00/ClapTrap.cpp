@@ -50,11 +50,11 @@ ClapTrap& ClapTrap::operator=(const ClapTrap& other)
 		<< "using '" << other.name << "' data !"
 		<< std::endl;
 	if (this == &other)
-		return (*this);
-	this->name = other.name;
-	this->hitPoints = other.hitPoints;
-	this->energyPoints = other.energyPoints;
-	this->attackDamage = other.attackDamage;
+	{
+		this->hitPoints = other.hitPoints;
+		this->energyPoints = other.energyPoints;
+		this->attackDamage = other.attackDamage;
+	}
 	return (*this);
 }
 
