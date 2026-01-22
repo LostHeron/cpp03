@@ -92,7 +92,7 @@ void	ClapTrap::attack(const std::string& target)
 	this->energyPoints--;
 	std::cout << "ClapTrap '" << this->name << "' attacks '"
 		<< target << "' causing " << this->attackDamage
-		<< " damage" << std::endl;
+		<< " damage points" << std::endl;
 }
 
 void	ClapTrap::takeDamage(unsigned int amount)
