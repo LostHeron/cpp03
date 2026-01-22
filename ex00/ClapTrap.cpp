@@ -143,6 +143,7 @@ void	ClapTrap::beRepaired(unsigned int amount)
 		<< amount << " passing from " << this->hitPoints << " to "
 		<< this->hitPoints + amount << std::endl;
 	this->hitPoints += amount;
+	this->energyPoints--;
 }
 
 const std::string&	ClapTrap::getName() const
