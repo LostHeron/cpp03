@@ -12,8 +12,6 @@
 
 #include "ClapTrap.hpp"
 #include "DiamondTrap.hpp"
-#include "FragTrap.hpp"
-#include "ScavTrap.hpp"
 #include <iostream>
 
 #define MSG(msg) std::cout << "~~~~~~~~~~~~~~~ " msg " ~~~~~~~~~~~~~~~~~~~~~" << std::endl;
@@ -179,4 +177,11 @@ int	main(void)
 		NL;
 	}
 	MSG("end");NL;NL;
+
+
+	MSG("test with new")
+	{
+		ClapTrap *ptr_a = new DiamondTrap("enzo");
+		delete ptr_a;
+	}
 }
