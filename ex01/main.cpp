@@ -177,5 +177,12 @@ int	main(void)
 		NL;
 	}
 	MSG("end");NL;NL;
+
+	{
+		ClapTrap *ptr_clap = new ScavTrap;
+		ptr_clap->attack("yo");
+		ptr_clap->::ClapTrap::attack("yo");
+		delete ptr_clap;
+	}
 }
 
